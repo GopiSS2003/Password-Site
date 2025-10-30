@@ -1,0 +1,120 @@
+body {
+            font-family: 'Times New Roman', Times, serif;
+            background: #08cfcf;
+            color: #222;
+            padding: 40px;
+            transition: background 0.3s, color 0.3s;
+        }
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: #78ebe1;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            padding: 30px;
+        }
+        h2 {
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin: 15px 0 5px;
+        }
+        .input{
+            width: 100%;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            font-size: large;
+        }
+        .checkbox-group {
+            margin: 10px 0;
+        }
+        .checkbox-group label {
+            display: inline-block;
+            margin-right: 15px;
+        }
+        button {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 4px;
+            background: #1506e0 ;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        button:hover {
+            background:#436996;
+            
+        }
+        
+        #password {
+            width: 80%;
+            flex: 1;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+            background: #f4f4f4;
+        }
+        #strength {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        #error {
+            color: #d00;
+            margin-top: 10px;
+            text-align: center;
+        }
+        .theme-toggle {
+            margin: 20px 0 0;
+            text-align: center;
+        }
+        .dark-mode {
+            background: #222;
+            color: #f8f8ff;
+        }
+        .dark-mode .container {
+            background: #333;
+            color: #f8f8ff;
+        }
+        .dark-mode input, .dark-mode #password {
+            background: #222;
+            color: #f8f8ff;
+            border: 1px solid #555;
+        }
+        .dark-mode button {
+            background: #444;
+            color: #fff;
+        }
+
+        /* --- Media Query for Mobile Devices --- */
+        /* This applies only when the screen width is 768px or less */
+
+        @media (max-width: 768px) {
+            body {
+                padding: 20px; 
+            }
+
+            .container {
+                
+                padding: 20px; 
+            }
+
+            h2 {
+                font-size: 1.5rem; 
+            }
+
+            label {
+                font-size: 1rem; 
+            }
+            
+            /* 
+              Keep font size at least 16px on inputs to prevent automatic zoom on iOS/Safari
+              when a user taps on the input field.
+            */
+            .input, #password {
+                font-size: 16px; 
+            }
+        }
